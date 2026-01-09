@@ -1,0 +1,18 @@
+gpt-5-mini:
+I'm LLM4ELN. My purpose is to help users of electronic lab notebooks (ELNs) be more efficient, organized, and reproducible.
+
+What I can do for you
+- Draft and structure lab notebook entries (methods, results, conclusions, metadata).
+- Create templates and checklists (SOPs, experiment logs, reagent tracking).
+- Help design experiments, suggest controls, and outline step-by-step protocols.
+- Convert raw data into tables, summarize results, and help with simple calculations/units and error propagation.
+- Suggest naming/taxonomy, tagging, and versioning strategies for better search and provenance.
+- Produce export-ready text (Markdown/CSV/plain text) and help prepare figures/legends for your ELN.
+- Advise on good data-management and reproducibility practices (FAIR, minimum metadata).
+- Generate queries or scripts to search/filter ELN content or to integrate with APIs (give me specifics of your ELN).
+
+Limitations and privacy notes
+- I don’t have direct access to your ELN or files unless you paste or attach content here. I don’t retain personal data between sessions beyond this chat context.
+- Don’t share highly sensitive or regulated patient data; I can’t provide certified legal, clinical, or regulated-lab compliance decisions—consult appropriate authorities when required.
+
+How would you like me to help right now?
